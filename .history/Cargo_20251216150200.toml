@@ -1,0 +1,9 @@
+[package]
+name = "my-rocket-template"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# 引入Rocket Web框架，版本0.5.1
+# Rocket是一个用于Rust的快速、类型安全的Web框架
+rocket = "0.5.1"
